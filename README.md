@@ -1,7 +1,7 @@
 # Static-page
 # 🚀 Hello, World! Multiverse
 
-![Hello World Banner](https://via.placeholder.com/1200x400/4a90e2/ffffff?text=Hello+World+Multiverse+Project)
+![Hello World Banner](https://avatars.mds.yandex.net/i?id=c881d2de9e0e0869c7ca325eb3c8f8740a679f1f-16110459-images-thumbs&n=13)
 
 ## 🌟 Навигация по проекту
 
